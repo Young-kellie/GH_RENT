@@ -1,0 +1,6 @@
+{
+  "name": "African Rent Management System",
+  "description": "A rent management platform tailored for African markets, featuring automated tenant screening with Gemini, secure Mobile Money and card payments, and detailed landlord dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
